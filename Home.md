@@ -29,3 +29,6 @@
 
 ## 2. Project Description
 
+When someone orders pizza for a group, they usually order cheese and pepperoni pizzas because they know that no one will complain. Our application seeks to go beyond, and empower users to be satisfied by the pizza that they will love instead of settling for the basics. Users can create groups, and members select what pizza toppings they prefer. With these preferences, an algorithm generate pizza orders that have portions for everyone that has toppings every user likes. 
+
+
