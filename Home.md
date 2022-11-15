@@ -1,1 +1,1 @@
-Welcome to the SeniorDesign wiki!
+1. Team Names and Project Abstract
