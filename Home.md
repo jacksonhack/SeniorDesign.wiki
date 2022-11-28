@@ -17,18 +17,23 @@
     * expenses to date or statement that there have not been any.
     * show monetary value of donated items and donation sources.
 9. Appendix
-    * include appropriate references, citations, links to code repositories, and meeting notes.
-    * there should be evidence justifying 45 hours of effort for each team member.
+    * Code Repository
+    * Fall Project Work
 
 ## 1. Team Names and Project Abstract
 
+### Members
 * Jackson Hacker, contributor
 * Baru Yogesh, contributor
 * Badri Vellambi, professor
 
+### Project Abstract
+When someone orders pizza for a group, they usually order cheese and pepperoni pizzas because they know that no one will complain. Our application seeks to go beyond, and empower users to be satisfied by the pizza that they will love instead of settling for the basics. Users can create groups, and members select what pizza toppings they prefer. With these preferences, an algorithm generate pizza orders that have portions for everyone that has toppings every user likes. 
+
+
 ## 2. Project Description
 
-When someone orders pizza for a group, they usually order cheese and pepperoni pizzas because they know that no one will complain. Our application seeks to go beyond, and empower users to be satisfied by the pizza that they will love instead of settling for the basics. Users can create groups, and members select what pizza toppings they prefer. With these preferences, an algorithm generate pizza orders that have portions for everyone that has toppings every user likes. 
+We will be completely redesigning a proof-of-concept mobile app that calculates ideal pizza orders for large groups of people based on their preferred topping choices. This app will be much more polished than the previous iteration, completely revamping the front-end and back-end from the ground-up. Orders will be calculated by performing a set-matching algorithm on all users' sets of preferred toppings to select an ideal order.
 
 ## 3. User Stories and Design Diagrams
 
@@ -46,7 +51,9 @@ When someone orders pizza for a group, they usually order cheese and pepperoni p
 
 ### Design Diagrams
 
-[Diagrams](https://github.com/jacksonhack/SeniorDesign/tree/main/Design_Diagrams)
+* [Level 0](https://github.com/jacksonhack/SeniorDesign/blob/main/Design_Diagrams/Design%20D0/Design%20D0.jpg)
+* [Level 1](https://github.com/jacksonhack/SeniorDesign/blob/main/Design_Diagrams/Design%20D1/Design%20D1.jpg)
+* [Level 2](https://github.com/jacksonhack/SeniorDesign/blob/main/Design_Diagrams/Design%20D2/Design%20D2.png)
 
 Description:
 
@@ -123,6 +130,14 @@ Revise product and self-review | 50% | 50%
 
 ## 6. Self-Assessment Essays
 
+### Fall Individual Capstone Assessments
+[Jackson Fall Assessment](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments/Jackson%20Hacker%20Individual%20Capstone%20Assessment.docx)
+
+[Baru Fall Assessment]()
+
+### Spring Essays
+TBD
+
 ## 7. Professional Biographies
 
 [Jackson Hacker](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%201-%20Biographies/JacksonHackerBio.md)
@@ -131,8 +146,20 @@ Revise product and self-review | 50% | 50%
 
 ## 8. Budget
 
-No Budget needed
+No Budget Needed- Free software tools being used.
 
 ## 9. Appendix
+### [Code Repository](https://github.com/jacksonhack/SeniorDesign)
+
+### Fall Project Work
+
+[Professional Biographies](https://github.com/jacksonhack/SeniorDesign/tree/main/Weekly%20Assignments/Week%201-%20Biographies)
+[Team Contracts and Personal Assessments](https://github.com/jacksonhack/SeniorDesign/tree/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments)
+[Software Design Diagrams](https://github.com/jacksonhack/SeniorDesign/tree/main/Design_Diagrams)
+[Task List](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%205-%20Task%20List/Task%20List.md)
+[Milestones, Timeline, and Effort Matrix](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%206-%20Milestones%2C%20Timeline%2C%20Effort%20Matrix/Milestones_Timeline_EffortMatrix.md)
+[Project Constrain Essay](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%207-%20Constraint%20Essay/Project%20Constraints.md)
+[Fall Project Presentation](https://docs.google.com/presentation/d/1B06qbor9_bPioSsB10WYm6eyZpUw-Sr5KQp6fS3P4Nk/edit#slide=id.g1786666ca2d_0_273)
+
 
 
