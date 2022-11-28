@@ -154,11 +154,17 @@ No Budget Needed- Free software tools being used.
 ### Fall Project Work
 
 [Professional Biographies](https://github.com/jacksonhack/SeniorDesign/tree/main/Weekly%20Assignments/Week%201-%20Biographies)
+
 [Team Contracts and Personal Assessments](https://github.com/jacksonhack/SeniorDesign/tree/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments)
+
 [Software Design Diagrams](https://github.com/jacksonhack/SeniorDesign/tree/main/Design_Diagrams)
+
 [Task List](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%205-%20Task%20List/Task%20List.md)
+
 [Milestones, Timeline, and Effort Matrix](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%206-%20Milestones%2C%20Timeline%2C%20Effort%20Matrix/Milestones_Timeline_EffortMatrix.md)
+
 [Project Constrain Essay](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%207-%20Constraint%20Essay/Project%20Constraints.md)
+
 [Fall Project Presentation](https://docs.google.com/presentation/d/1B06qbor9_bPioSsB10WYm6eyZpUw-Sr5KQp6fS3P4Nk/edit#slide=id.g1786666ca2d_0_273)
 
 
