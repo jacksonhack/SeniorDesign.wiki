@@ -134,7 +134,7 @@ Revise product and self-review | 50% | 50%
 ### Fall Individual Capstone Assessments
 [Jackson Fall Assessment](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments/Jackson%20Hacker%20Individual%20Capstone%20Assessment.docx)
 
-[Baru Fall Assessment]()
+[Baru Fall Assessment](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments/Baru%20Yogesh%20Individual%20Capstone%20Assessment.pdf)
 
 ### Spring Essays
 TBD
