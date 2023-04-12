@@ -97,6 +97,46 @@ Please allow up to 30 seconds for the order to be generated.
 
 ## 8. Summary of Hours and Justification
 
+### Jackson Hour Summary
+
+#### Fall: 30 Total Hours
+
+| Work Description | Hours Spent |
+|:-----------------|:------------|
+| Researching original What2Pizza implementation | 2 |
+| Exploring alternative Front-End frameworks to React Native | 2 |
+| Practicing and Brushing up on React Native | 4 |
+| Wireframing and Concept Art | 5 |
+| Researching existing algorithms for preference matching | 4 |
+| Meeting with and Speaking to Professor | 3 |
+| Weekly Fall Assignments for planning and documentation (can be found in Appendix) | 10 |
+| **Total** | **30** |
+
+
+#### Spring: 47 Total Hours
+
+| Work Description | Hours Spent |
+|:-----------------|:------------|
+| Meetings with Professor | 4 |
+| Weekly Spring Assignments (Test Plan, User Manual, Poster) | 8 |
+| Mobile App Screen Design/Development and Navigation | 8 |
+| Mobile App Connection to Back-End and Error Handling | 10 |
+| Algorithm Development and Testing | 12 |
+| Testing, Debugging, and putting together Demo | 5 |
+| **Total** | **47** |
+
+#### Total Hours for Jackson: 77
+
+### Baru Hour Summary
+
+#### Fall
+
+#### Spring
+
+#### Total Hours for Baru: 
+
+### Total Hours Spent on Project: ****
+
 ## 9. Summary of Expenses
 
 No Budget Used- Software was developed using entirely free tools and personal devices.
