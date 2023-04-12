@@ -40,11 +40,8 @@ MyPi is a mobile application that allows large groups of people to generate idea
 ### Full Test Plan with Case Descriptions and Results can be found [here](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Spring%20Assignment%201-%20Test%20Plan/Test%20Plan.pdf)
 
 ### Test Results
-| Test Id | Normal/ Abnormal | Blackbox/ Whitebox | Functional/
 
-Performance | Unit/
-
-Integration | Result and Notes                                                                                                          |
+| Test Id | Normal/ Abnormal | Blackbox/ Whitebox | Functional/Performance | Unit/Integration | Result and Notes                                                                                                     |
 | ------- | ---------------- | ------------------ | ------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
 | CO1     | Normal           | Blackbox           | Functional               | Integration        | PASS- Calls to Create Order endpointsucceed from app, and resulting order can be looked up with /order endpoint           |
 | CO2     | Abnormal         | Blackbox           | Functional               | Integration        | PASS- Without a connection to the active backend, an error message is shown when an attempt is made to create an order    |
