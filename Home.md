@@ -3,24 +3,18 @@
 ## Table of Contents
 
 1. Team Names and Project Description
-2. Project Description
-3. User Stories and Design Diagrams
-    * User Stories
-    * Design Diagrams: Level 0, Level 1 and Level 2 
-    * Description of the Diagrams: including conventions and a brief description of the purpose of each component.
-4. Project Tasks and Timeline
-    * Task List
-    * Timeline
-    * Effort Matrix
-
-5. PPT Slideshow (includes ABET Concerns)
-6. Self-Assessment Essays
-7. Professional Biographies
-8. Budget 
-    * expenses to date or statement that there have not been any.
-    * show monetary value of donated items and donation sources.
-9. Appendix
-    * Code Repository
+2. User Interface Specification and Design
+3. Test Plan and Results
+4. User Manual
+5. Final Spring PPT Slideshow
+6. Final Expo Poster
+7. Self-Assessment Essays
+    * Initial Self-Assessments
+    * Final Self-Assessments
+8. Summary of Hours and Justification
+9. Summary of Expenses
+10. Appendix
+    * Code Repositories
     * Fall Project Work
 
 ## 1. Team Names and Project Description
