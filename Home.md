@@ -150,7 +150,8 @@ TBD
 No Budget Needed- Free software tools being used.
 
 ## 9. Appendix
-### [Code Repository](https://github.com/jacksonhack/SeniorDesign)
+### [Front-End Code Repository](https://github.com/jacksonhack/mypi-mobile)
+### [Back-End Code Repository](https://github.com/BaruYogesh/mypi_algo)
 
 ### Fall Project Work
 
