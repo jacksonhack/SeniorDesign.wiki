@@ -79,7 +79,11 @@ Please allow up to 30 seconds for the order to be generated.
 
 ## 5. Final PowerPoint Presentation
 
+### Spring Presentation can be seen [here](https://docs.google.com/presentation/d/13wA5Y6OncLqPOQTU3gVS8D99ry8moMHii-JUgGqUJUk/edit#slide=id.g20f28bb702c_0_35)
+
 ## 6. Final Expo Poster
+
+### Our Expo poster can be viewed [here](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Spring%20Assignment%204-%20Poster/MyPi%20Poster.pdf)
 
 ## 7. Self-Assessment Essays
 
