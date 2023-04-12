@@ -56,6 +56,27 @@ MyPi is a mobile application that allows large groups of people to generate idea
 
 ## 4. User Manual
 
+### Full User Manual can be found [here](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Spring%20Assignment%202-%20User%20Manual/User_Manual.md)
+
+### User Manual Screenshots
+
+![image](https://user-images.githubusercontent.com/56742154/231581098-4b52b7f5-00f8-402b-8653-08fc1c06120e.png)
+![image](https://user-images.githubusercontent.com/56742154/231581236-0c532f4a-fc2b-42a2-a774-56acab944002.png)
+
+### FAQ
+
+#### **Is this app available for iOS and Android?**
+
+Yes, MyPi is currently available for both iOS and Android through the Expo Go app.
+
+#### **Do all of my users have to be on the same platform as me?**
+
+No, MyPi is cross-platform and can be used by both iOS and Android users simultaneously for the same order.
+
+#### **How long does it take to generate an order?**
+
+Please allow up to 30 seconds for the order to be generated.
+
 ## 5. Final PowerPoint Presentation
 
 ## 6. Final Expo Poster
