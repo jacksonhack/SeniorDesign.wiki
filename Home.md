@@ -93,7 +93,7 @@ Please allow up to 30 seconds for the order to be generated.
 [Baru Fall Assessment](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Week%203-%20Contract%20and%20Assessments/Baru%20Yogesh%20Individual%20Capstone%20Assessment.pdf)
 
 ### Spring Final Assessment Essays
-TBD
+[Jackson Final Assessment](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Spring%20Assignment%206-%20Final%20Assessments/Final%20Self%20Assessment-%20Jackson.pdf)
 
 ## 8. Summary of Hours and Justification
 
