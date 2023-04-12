@@ -23,14 +23,14 @@
     * Code Repository
     * Fall Project Work
 
-## 1. Team Names and Project Abstract
+## 1. Team Names and Project Description
 
 ### Members
 * Jackson Hacker, contributor
 * Baru Yogesh, contributor
 * Badri Vellambi, professor
 
-### Project Abstract
+### Project Abstract/Description
 MyPi is a mobile application that allows large groups of people to generate ideal pizza orders. An organizer at a large event can create an order, which all attendees may join and select their pizza topping preferences. Using a modified vertex cover algorithm over a bipartite mapping of candidate pizzas to users, an order that will satisfy everyone's unique preferences is generated.
 
 
