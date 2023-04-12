@@ -1,6 +1,8 @@
+# MyPi Final Design Report
+
 ## Table of Contents
 
-1. Team Names and Project Abstract
+1. Team Names and Project Description
 2. Project Description
 3. User Stories and Design Diagrams
     * User Stories
@@ -29,7 +31,7 @@
 * Badri Vellambi, professor
 
 ### Project Abstract
-When someone orders pizza for a group, they usually order cheese and pepperoni pizzas because they know that no one will complain. Our application seeks to go beyond, and empower users to be satisfied by the pizza that they will love instead of settling for the basics. Users can create groups, and members select what pizza toppings they prefer. With these preferences, an algorithm generate pizza orders that have portions for everyone that has toppings every user likes. 
+MyPi is a mobile application that allows large groups of people to generate ideal pizza orders. An organizer at a large event can create an order, which all attendees may join and select their pizza topping preferences. Using a modified vertex cover algorithm over a bipartite mapping of candidate pizzas to users, an order that will satisfy everyone's unique preferences is generated.
 
 
 ## 2. Project Description
