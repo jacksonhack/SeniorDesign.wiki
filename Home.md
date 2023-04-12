@@ -27,8 +27,13 @@
 ### Project Abstract/Description
 MyPi is a mobile application that allows large groups of people to generate ideal pizza orders. An organizer at a large event can create an order, which all attendees may join and select their pizza topping preferences. Using a modified vertex cover algorithm over a bipartite mapping of candidate pizzas to users, an order that will satisfy everyone's unique preferences is generated.
 
-
 ## 2. User Interface Specification and Design
+
+### Initial Wireframes:
+![](https://github.com/jacksonhack/SeniorDesign/blob/0ea5095ffc43207c28004556276aa19ef2544eee/Mobile%20Wireframes%20and%20Concepts/Wireframes/wireframes%20image.png)
+
+### UI Concept for Landing Page:
+![](https://raw.githubusercontent.com/jacksonhack/SeniorDesign/main/Mobile%20Wireframes%20and%20Concepts/Welcome%20Page%20Concept%20Art/MyPi%20Welcome%20Page.png)
 
 ## 3. Test Plan and Results
 
