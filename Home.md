@@ -37,6 +37,26 @@ MyPi is a mobile application that allows large groups of people to generate idea
 
 ## 3. Test Plan and Results
 
+### Full Test Plan with Case Descriptions and Results can be found [here](https://github.com/jacksonhack/SeniorDesign/blob/main/Weekly%20Assignments/Spring%20Assignment%201-%20Test%20Plan/Test%20Plan.pdf)
+
+### Test Results
+| Test Id | Normal/ Abnormal | Blackbox/ Whitebox | Functional/
+
+Performance | Unit/
+
+Integration | Result and Notes                                                                                                          |
+| ------- | ---------------- | ------------------ | ------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| CO1     | Normal           | Blackbox           | Functional               | Integration        | PASS- Calls to Create Order endpointsucceed from app, and resulting order can be looked up with /order endpoint           |
+| CO2     | Abnormal         | Blackbox           | Functional               | Integration        | PASS- Without a connection to the active backend, an error message is shown when an attempt is made to create an order    |
+| MAJO1   | Normal           | Blackbox           | Functional               | Unit               | PASS- Order created using postman and a user can join via mobile app using the associated code                            |
+| MAJO2   | Abnormal         | Blackbox           | Functional               | Unit               | PASS- Using a random invalid code to join an order results in an error message                                            |
+| TOP1    | Both             | Whitebox           | Functional               | Unit               | PASS- Once joined into an order, users are shown only toppings from the database, and are able to select them as expected |
+| ALGO1   | Normal           | Whitebox           | Performance              | Unit               | FAIL- HTTP requests to generate orders time out when a group is of 40 users or larger                                     |
+| ALGO2   | Normal           | Whitebox           | Functional               | Unit               | PASS- All attempted test inputs on the algorithm generate N/2 or more pizzas, with every user being satisfied             |
+| GEN1    | Normal           | Blackbox           | Functional               | Integration        | PASS- Using about 10 devices, we were able to create, join, and generate an order that makes sense                        |
+| API1    | Normal           | Whitebox           | Functional               | Unit               | PASS- Running a Postman collection that hits all endpoints was successful                                                 |
+| API2    | Abnormal         | Whitebox           | Performance              | Integration        | PASS- Running our Postman collections several times in parallel was handled gracefully                                    |
+
 ## 4. User Manual
 
 ## 5. Final PowerPoint Presentation
