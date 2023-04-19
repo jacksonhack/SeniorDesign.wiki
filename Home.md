@@ -156,7 +156,7 @@ Please allow up to 30 seconds for the order to be generated.
 
 #### Total Hours for Baru: 76
 
-### Total Hours Spent on Project: 153 ****
+### Total Hours Spent on Project: 153
 
 ## 9. Summary of Expenses
 
