@@ -129,13 +129,34 @@ Please allow up to 30 seconds for the order to be generated.
 
 ### Baru Hour Summary
 
-#### Fall
+#### Fall: 28 Hours
 
-#### Spring
+| Work Description | Hours Spent |
+|:-----------------|:------------|
+| Researching original What2Pizza implementation | 2 |
+| Researching existing algorithms for preference matching | 4 |
+| Making choices between different technologies (MongoDB vs SQL, FastAPI vs Flask, etc.) | 4 |
+| Learning FastAPI, Pydantic, and other libraries for writing the server | 5 |
+| Meeting with and Speaking to Professor | 3 |
+| Weekly Fall Assignments for planning and documentation (can be found in Appendix) | 10 |
 
-#### Total Hours for Baru: 
 
-### Total Hours Spent on Project: ****
+#### Spring: 48 Hours
+
+| Work Description | Hours Spent |
+|:-----------------|:------------|
+| Meetings with Professor | 4 |
+| Weekly Spring Assignments (Test Plan, User Manual, Poster) | 8 |
+| Creating Data Models for different datatypes | 4 |
+| Writing REST endpoints for all connections with client | 10 | 
+| Configuring web services (Heroku, MongoDB) | 5 | 
+| Algorithm Development and Testing | 12 |
+| Testing, Debugging, and putting together Demo | 5 |
+
+
+#### Total Hours for Baru: 76
+
+### Total Hours Spent on Project: 153 ****
 
 ## 9. Summary of Expenses
 
